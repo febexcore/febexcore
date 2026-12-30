@@ -15,7 +15,7 @@ Cybersecurity enthusiast who enjoys finding weak spots before someone else does 
 Kali Linux · Burp Suite · Nmap · Wireshark · Python · Linux
 
 ### 📫 Contact
-tanvirahmed.febex@gmail.com
+rnrihan54@gmail.com
 
 All testing is done in legal labs and with permission
 
